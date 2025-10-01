@@ -36,7 +36,7 @@ public void run(){
             s=s+1;
             int m=jProgressBar1.getMaximum();
             int v=jProgressBar1.getValue();
-            if(v<m){
+            if(v<m){  
                 jProgressBar1.setValue(jProgressBar1.getValue()+1);
             }
             else{
